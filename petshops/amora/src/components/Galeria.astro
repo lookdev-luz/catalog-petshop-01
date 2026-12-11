@@ -1,0 +1,28 @@
+---
+const fotos = [
+  { src: '/images/gallery/banho.svg', alt: 'Cão de pelagem clara durante o banho, com espuma e água', legenda: 'Banho com água morna', grande: true },
+  { src: '/images/gallery/gato-tosa.svg', alt: 'Gato de pelagem cinza em sessão de tosa', legenda: 'Tosa no tempo do pet', grande: false },
+  { src: '/images/gallery/ambiente.svg', alt: 'Ambiente de descanso com cama e almofada', legenda: 'Espaço de descanso', grande: false },
+  { src: '/images/gallery/cao-feliz.svg', alt: 'Cão feliz de orelhas caídas', legenda: 'Pós-banho com carinho', grande: false },
+  { src: '/images/gallery/gato-cinza.svg', alt: 'Gato cinza de olhos azuis', legenda: 'Escovação suave', grande: false },
+  { src: '/images/gallery/filhote.svg', alt: 'Filhote de cão e filhote de gato juntos', legenda: 'Primeira visita', grande: true },
+];
+---
+<section id="galeria" aria-labelledby="titulo-galeria" class="mx-auto max-w-7xl px-6 py-20 lg:py-28">
+  <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+    <div>
+      <p class="rotulo">Galeria</p>
+      <h2 id="titulo-galeria" class="mt-3 text-4xl sm:text-5xl">Um pouco do nosso dia a dia</h2>
+    </div>
+    <p class="max-w-sm text-sm text-texto-suave">Ilustrações demonstrativas de ambientes, serviços e animais. Substitua por fotos reais do estabelecimento.</p>
+  </div>
+
+  <ul class="mt-12 grid auto-rows-[15rem] grid-cols-2 gap-4 md:grid-cols-3 md:auto-rows-[17rem] lg:gap-6">
+    {fotos.map((foto) => (
+      <li class={`group relative overflow-hidden rounded-[1.75rem] bg-fundo-alt ${foto.grande ? 'md:row-span-2' : ''}`}>
+        <img src={foto.src} alt={foto.alt} width="600" height="600" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
+        <p class="absolute bottom-4 left-4 rounded-full bg-superficie/95 px-4 py-1.5 text-sm font-semibold text-texto">{foto.legenda}</p>
+      </li>
+    ))}
+  </ul>
+</section>

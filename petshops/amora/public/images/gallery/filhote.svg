@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Filhotes de cão e gato"><title>Filhotes de cão e gato</title><rect width="600" height="600" fill="#F2D2BC"/>
+<g transform="translate(200 320) scale(0.7)">
+  <ellipse fill="#D9B98E" cx="-84" cy="-6" rx="34" ry="70" transform="rotate(12 -84 -6)"/>
+  <ellipse fill="#D9B98E" cx="84" cy="-6" rx="34" ry="70" transform="rotate(-12 84 -6)"/>
+  <ellipse fill="#F1E1C7" cx="0" cy="0" rx="82" ry="84"/>
+  <ellipse fill="#F6EADB" cx="0" cy="34" rx="46" ry="36"/>
+  <ellipse fill="#1F1D1B" cx="-30" cy="-16" rx="9" ry="11"/>
+  <ellipse fill="#1F1D1B" cx="30" cy="-16" rx="9" ry="11"/>
+  <circle fill="#fff" cx="-27" cy="-20" r="3"/>
+  <circle fill="#fff" cx="33" cy="-20" r="3"/>
+  <ellipse fill="#1F1D1B" cx="0" cy="18" rx="12" ry="9"/>
+  <path fill="#D9775B" d="M-9 44 Q0 42 9 44 Q9 62 0 66 Q-9 62 -9 44 Z"/>
+</g>
+<g transform="translate(410 340) scale(0.7)">
+  <path fill="#E5A56E" d="M-70 -40 L-60 -150 L-10 -70 Z M70 -40 L60 -150 L10 -70 Z"/>
+  <path fill="#E9A9A0" d="M-56 -60 L-52 -120 L-24 -76 Z M56 -60 L52 -120 L24 -76 Z"/>
+  <ellipse fill="#E5A56E" cx="0" cy="0" rx="92" ry="80"/>
+  <ellipse fill="#8DB36D" cx="-34" cy="-12" rx="11" ry="14"/>
+  <ellipse fill="#8DB36D" cx="34" cy="-12" rx="11" ry="14"/>
+  <ellipse fill="#1F1D1B" cx="-34" cy="-12" rx="3" ry="10"/>
+  <ellipse fill="#1F1D1B" cx="34" cy="-12" rx="3" ry="10"/>
+  <path fill="#5A3B2C" d="M-8 14 L8 14 L0 24 Z"/>
+  <path stroke="#5A3B2C" stroke-width="3" fill="none" stroke-linecap="round" d="M0 24 Q-8 36 -18 30 M0 24 Q8 36 18 30"/>
+  <g stroke="#5A3B2C" stroke-width="2.5" stroke-linecap="round" opacity=".7">
+    <path d="M-58 18 L-96 10 M-58 28 L-96 30 M58 18 L96 10 M58 28 L96 30"/>
+  </g>
+</g></svg>

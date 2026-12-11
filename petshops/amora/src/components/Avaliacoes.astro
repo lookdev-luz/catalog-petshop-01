@@ -1,0 +1,32 @@
+---
+import { avaliacoes } from '../data/avaliacoes';
+import Icone from './vue/Icone.vue';
+---
+<section id="avaliacoes" aria-labelledby="titulo-avaliacoes" class="bg-fundo-alt">
+  <div class="mx-auto max-w-7xl px-6 py-20 lg:py-28">
+    <div class="max-w-2xl">
+      <p class="rotulo">Avaliações</p>
+      <h2 id="titulo-avaliacoes" class="mt-3 text-4xl sm:text-5xl">O que dizem sobre o atendimento</h2>
+      <p class="mt-4 rounded-xl border border-dashed border-primaria/60 px-4 py-3 text-sm text-texto-suave">
+        <strong class="font-semibold text-texto">Avaliações ilustrativas.</strong> Textos fictícios criados apenas para demonstrar o layout. Não são depoimentos de clientes reais.
+      </p>
+    </div>
+
+    <ul class="mt-12 grid gap-6 md:grid-cols-3">
+      {avaliacoes.map((a) => (
+        <li class="flex flex-col gap-5 rounded-[1.75rem] border border-borda bg-superficie p-8">
+          <div class="flex gap-1 text-primaria" role="img" aria-label={`Nota ${a.nota} de 5`}>
+            {Array.from({ length: 5 }, (_, i) => (
+              <Icone nome="Star" tamanho={18} class={i < a.nota ? 'fill-current' : 'opacity-30'} />
+            ))}
+          </div>
+          <blockquote class="flex-1 font-display text-xl leading-snug">“{a.texto}”</blockquote>
+          <figcaption class="text-sm">
+            <span class="block font-semibold">{a.nome}</span>
+            <span class="text-texto-suave">{a.pet}</span>
+          </figcaption>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

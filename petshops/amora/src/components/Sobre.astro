@@ -1,0 +1,70 @@
+---
+import Icone from './vue/Icone.vue';
+---
+<section id="sobre" aria-labelledby="titulo-sobre" class="mx-auto max-w-7xl px-6 py-20 lg:py-28">
+  <div class="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
+    <div class="relative order-2 lg:order-1">
+      <img src="/images/hero/sobre.svg" alt="Ilustração de um cão sentado em um ambiente acolhedor" width="600" height="500" loading="lazy" class="w-full rounded-[2.5rem] object-cover" />
+      <p class="absolute -bottom-6 right-6 max-w-[14rem] rounded-2xl bg-primaria p-5 font-display text-lg leading-snug text-primaria-texto">
+        “Cada pet é único, e o nosso ritmo também.”
+      </p>
+    </div>
+
+    <div class="order-1 lg:order-2">
+      <p class="rotulo">Sobre o pet shop</p>
+      <h2 id="titulo-sobre" class="mt-3 text-4xl sm:text-5xl">Uma casa para quem ama bichos</h2>
+      <div class="mt-6 space-y-5 text-lg leading-relaxed text-texto-suave">
+        <p>
+          A Amora nasceu da vontade de oferecer um lugar tranquilo para cães e gatos, onde o banho e a tosa acontecem sem pressa e com respeito ao jeito de cada um.
+        </p>
+        <p>
+          Acreditamos que o cuidado começa na escuta. Conversamos com o tutor antes de cada atendimento, respeitamos o tempo de adaptação e usamos produtos suaves, escolhidos com critério.
+        </p>
+        <p>
+          Nosso compromisso é o bem-estar: um pet limpo, confortável e feliz para voltar para casa.
+        </p>
+      </div>
+      <ul class="mt-8 grid gap-4 sm:grid-cols-2">
+        <li class="flex items-start gap-3 rounded-2xl bg-superficie p-5">
+          <Icone nome="Dog" tamanho={22} class="mt-0.5 shrink-0 text-primaria" />
+          <span><strong class="block font-semibold">Atendimento personalizado</strong><span class="text-sm text-texto-suave">Um horário por pet, sem filas.</span></span>
+        </li>
+        <li class="flex items-start gap-3 rounded-2xl bg-superficie p-5">
+          <Icone nome="Cat" tamanho={22} class="mt-0.5 shrink-0 text-primaria" />
+          <span><strong class="block font-semibold">Respeito ao temperamento</strong><span class="text-sm text-texto-suave">Pausas e ambiente silencioso para gatos.</span></span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="diferenciais" aria-labelledby="titulo-diferenciais" class="bg-destaque-fundo/50">
+  <div class="mx-auto max-w-7xl px-6 py-20 lg:py-24">
+    <div class="max-w-2xl">
+      <p class="rotulo">Diferenciais</p>
+      <h2 id="titulo-diferenciais" class="mt-3 text-4xl sm:text-5xl">O que você encontra aqui</h2>
+    </div>
+    <ul class="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <li>
+        <Icone nome="Sparkles" tamanho={28} class="text-primaria" />
+        <h3 class="mt-4 text-2xl">Qualidade dos produtos</h3>
+        <p class="mt-2 text-texto-suave">Marcas selecionadas, com ingredientes e fórmulas que fazem sentido para cada necessidade.</p>
+      </li>
+      <li>
+        <Icone nome="HeartHandshake" tamanho={28} class="text-primaria" />
+        <h3 class="mt-4 text-2xl">Atendimento acolhedor</h3>
+        <p class="mt-2 text-texto-suave">Explicamos cada etapa e tiramos dúvidas com paciência, antes e depois do serviço.</p>
+      </li>
+      <li>
+        <Icone nome="ShieldCheck" tamanho={28} class="text-primaria" />
+        <h3 class="mt-4 text-2xl">Higiene rigorosa</h3>
+        <p class="mt-2 text-texto-suave">Ferramentas higienizadas a cada uso e ambiente limpo em todos os atendimentos.</p>
+      </li>
+      <li>
+        <Icone nome="Clock" tamanho={28} class="text-primaria" />
+        <h3 class="mt-4 text-2xl">Praticidade</h3>
+        <p class="mt-2 text-texto-suave">Monte sua sacola online e solicite o agendamento em poucos cliques, sem precisar ligar.</p>
+      </li>
+    </ul>
+  </div>
+</section>

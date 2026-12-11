@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Cão em banho"><title>Cão em banho</title><rect width="600" height="600" fill="#DCE6D6"/><rect x="60" y="380" width="480" height="30" rx="15" fill="#9FB89A"/><path fill="#fff" opacity=".7" d="M140 200c30-40 80-40 110 0M330 170c28-34 70-34 96 0"/>
+<g transform="translate(300 270) scale(0.9)">
+  <ellipse fill="#CDBFA8" cx="-84" cy="-6" rx="34" ry="70" transform="rotate(12 -84 -6)"/>
+  <ellipse fill="#CDBFA8" cx="84" cy="-6" rx="34" ry="70" transform="rotate(-12 84 -6)"/>
+  <ellipse fill="#E8E0D2" cx="0" cy="0" rx="82" ry="84"/>
+  <ellipse fill="#F6EADB" cx="0" cy="34" rx="46" ry="36"/>
+  <ellipse fill="#1F1D1B" cx="-30" cy="-16" rx="9" ry="11"/>
+  <ellipse fill="#1F1D1B" cx="30" cy="-16" rx="9" ry="11"/>
+  <circle fill="#fff" cx="-27" cy="-20" r="3"/>
+  <circle fill="#fff" cx="33" cy="-20" r="3"/>
+  <ellipse fill="#1F1D1B" cx="0" cy="18" rx="12" ry="9"/>
+  <path fill="#D9775B" d="M-9 44 Q0 42 9 44 Q9 62 0 66 Q-9 62 -9 44 Z"/>
+</g></svg>

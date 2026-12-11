@@ -1,0 +1,65 @@
+---
+import '../styles/global.css';
+import CarrinhoPainel from '../components/vue/CarrinhoPainel.vue';
+import { negocio } from '../data/negocio';
+
+interface Props {
+  titulo?: string;
+  descricao?: string;
+  imagemSocial?: string;
+}
+
+const {
+  titulo = `${negocio.nome} | Banho, tosa e produtos para pets`,
+  descricao = negocio.descricao,
+  imagemSocial = '/images/hero/composicao.svg',
+} = Astro.props;
+
+const urlPagina = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
+const urlImagem = new URL(imagemSocial, Astro.site ?? Astro.url).href;
+---
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{titulo}</title>
+    <meta name="description" content={descricao} />
+    <meta name="theme-color" content="#faf4ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1d1a18" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href={urlPagina.href} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content={negocio.nome} />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descricao} />
+    <meta property="og:url" content={urlPagina.href} />
+    <meta property="og:image" content={urlImagem} />
+    <meta property="og:image:alt" content="Cão e gato ilustrados, símbolo do Amora Pet Shop" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={titulo} />
+    <meta name="twitter:description" content={descricao} />
+    <meta name="twitter:image" content={urlImagem} />
+
+    <!-- Aplica o tema antes da primeira pintura para evitar flash claro/escuro. -->
+    <script is:inline>
+      (function () {
+        try {
+          var salvo = localStorage.getItem('amora-tema');
+          var escuro = salvo ? salvo === 'escuro' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (escuro) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-fundo text-texto">
+    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-primaria focus:px-4 focus:py-2 focus:text-primaria-texto">
+      Pular para o conteúdo
+    </a>
+    <slot />
+    <CarrinhoPainel client:idle />
+  </body>
+</html>

@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Hero from '../components/Hero.astro';
+import Categorias from '../components/Categorias.astro';
+import VitrineProdutos from '../components/vue/VitrineProdutos.vue';
+import Servicos from '../components/Servicos.astro';
+import FormularioAgendamento from '../components/vue/FormularioAgendamento.vue';
+import Sobre from '../components/Sobre.astro';
+import Galeria from '../components/Galeria.astro';
+import Avaliacoes from '../components/Avaliacoes.astro';
+import Faq from '../components/Faq.astro';
+import Contato from '../components/Contato.astro';
+import Rodape from '../components/Rodape.astro';
+import { negocio } from '../data/negocio';
+---
+<BaseLayout
+  titulo={`${negocio.nome} | Banho, tosa e produtos para pets`}
+  descricao="Produtos para cães e gatos, banho e tosa com hora marcada e atendimento personalizado. Demonstração de site para pet shop."
+>
+  <Cabecalho />
+  <main id="conteudo">
+    <Hero />
+    <Categorias />
+
+    <section id="produtos" aria-labelledby="titulo-produtos" class="mx-auto max-w-7xl scroll-mt-24 px-6 py-20 lg:py-28">
+      <div class="max-w-2xl">
+        <p class="rotulo">Vitrine</p>
+        <h2 id="titulo-produtos" class="mt-3 text-4xl sm:text-5xl">Produtos escolhidos com carinho</h2>
+        <p class="mt-4 text-lg text-texto-suave">Filtre por categoria, pesquise ou ordene. Quando quiser, adicione à sacola e envie o resumo.</p>
+      </div>
+      <div class="mt-12">
+        <VitrineProdutos client:visible />
+      </div>
+    </section>
+
+    <Servicos />
+
+    <section id="agendamento" aria-labelledby="titulo-agendamento" class="scroll-mt-24 bg-fundo-alt">
+      <div class="mx-auto max-w-7xl px-6 py-20 lg:py-28">
+        <FormularioAgendamento client:visible />
+      </div>
+    </section>
+
+    <Sobre />
+    <Galeria />
+    <Avaliacoes />
+    <Faq />
+    <Contato />
+  </main>
+  <Rodape />
+</BaseLayout>

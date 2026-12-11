@@ -1,0 +1,63 @@
+---
+import { negocio } from '../data/negocio';
+import Icone from './vue/Icone.vue';
+const e = negocio.endereco;
+const mapaBusca = `https://www.openstreetmap.org/search?query=${encodeURIComponent(`${e.logradouro}, ${e.bairro}, ${e.cidade}`)}`;
+---
+<section id="contato" aria-labelledby="titulo-contato" class="bg-fundo-alt">
+  <div class="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-2 lg:gap-16 lg:py-28">
+    <div>
+      <p class="rotulo">Localização e contato</p>
+      <h2 id="titulo-contato" class="mt-3 text-4xl sm:text-5xl">Venha nos visitar</h2>
+      <p class="mt-4 max-w-md text-lg text-texto-suave">Endereço, horários e canais de atendimento. Todos os dados são fictícios.</p>
+
+      <dl class="mt-10 space-y-8">
+        <div class="flex gap-4">
+          <dt class="shrink-0"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-destaque-fundo text-destaque"><Icone nome="MapPin" tamanho={20} /></span></dt>
+          <dd>
+            <p class="font-semibold">Endereço</p>
+            <p class="text-texto-suave">{e.logradouro}, {e.bairro}<br />{e.cidade} – {e.uf} · CEP {e.cep}</p>
+            <p class="mt-1 text-sm text-texto-suave">{e.referencia}</p>
+            <a href={mapaBusca} target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm font-semibold text-primaria underline underline-offset-4">Ver no mapa</a>
+          </dd>
+        </div>
+        <div class="flex gap-4">
+          <dt class="shrink-0"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-destaque-fundo text-destaque"><Icone nome="Clock" tamanho={20} /></span></dt>
+          <dd>
+            <p class="font-semibold">Horários</p>
+            <ul class="mt-1 space-y-1 text-texto-suave">
+              {negocio.horarios.map((h) => (
+                <li><span class="inline-block w-44">{h.dias}</span> {h.horario}</li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+        <div class="flex gap-4">
+          <dt class="shrink-0"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-destaque-fundo text-destaque"><Icone nome="Phone" tamanho={20} /></span></dt>
+          <dd>
+            <p class="font-semibold">Canais de atendimento</p>
+            <ul class="mt-1 space-y-1 text-texto-suave">
+              <li>Telefone (demonstração): {negocio.telefoneExibicao}</li>
+              <li>E-mail: <a class="underline underline-offset-4 hover:text-primaria" href={`mailto:${negocio.email}`}>{negocio.email}</a></li>
+              <li>Instagram: {negocio.instagram}</li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="flex flex-col justify-between gap-8 rounded-[2rem] bg-superficie p-8 lg:p-10">
+      <div>
+        <h3 class="text-3xl">Prefere conversar?</h3>
+        <p class="mt-3 text-texto-suave">Envie uma mensagem com dúvidas sobre produtos ou serviços. Respondemos no horário de funcionamento.</p>
+      </div>
+      <div class="flex flex-col gap-3 sm:flex-row">
+        <a href={`mailto:${negocio.email}?subject=${encodeURIComponent('Contato pelo site')}`} class="botao-primario">
+          <Icone nome="Mail" tamanho={18} /> Enviar e-mail
+        </a>
+        <a href="#agendamento" class="botao-secundario">Solicitar agendamento</a>
+      </div>
+      <p class="text-xs text-texto-suave">Telefone e e-mail são apenas demonstrativos. Nenhum contato real é feito por este site.</p>
+    </div>
+  </div>
+</section>

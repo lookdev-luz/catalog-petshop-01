@@ -1,0 +1,46 @@
+---
+import Icone from './vue/Icone.vue';
+import { negocio } from '../data/negocio';
+---
+<section id="inicio" class="relative overflow-hidden">
+  <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-20 pt-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:pb-28 lg:pt-20">
+    <div class="order-2 lg:order-1">
+      <p class="rotulo">Banho, tosa e produtos para pets</p>
+      <h1 class="mt-5 text-5xl leading-[1.02] sm:text-6xl lg:text-7xl">
+        Todo carinho que seu <em class="font-display italic text-primaria">melhor amigo</em> merece.
+      </h1>
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-texto-suave">
+        {negocio.descricao} Escolha produtos com calma ou solicite um horário para o banho e a tosa, tudo em poucos passos.
+      </p>
+
+      <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+        <a href="#produtos" class="botao-primario">Conhecer produtos</a>
+        <a href="#agendamento" class="botao-secundario">Agendar banho e tosa</a>
+      </div>
+
+      <ul class="mt-10 grid gap-4 text-sm text-texto-suave sm:grid-cols-3">
+        <li class="flex items-center gap-2"><Icone nome="Leaf" tamanho={18} class="text-destaque" /> Produtos selecionados</li>
+        <li class="flex items-center gap-2"><Icone nome="HeartHandshake" tamanho={18} class="text-destaque" /> Atendimento calmo</li>
+        <li class="flex items-center gap-2"><Icone nome="ShieldCheck" tamanho={18} class="text-destaque" /> Higiene em primeiro lugar</li>
+      </ul>
+    </div>
+
+    <div class="order-1 lg:order-2">
+      <div class="relative mx-auto max-w-xl">
+        <div class="absolute -left-4 top-10 hidden h-24 w-24 rounded-full border border-borda sm:block" aria-hidden="true"></div>
+        <img
+          src="/images/hero/composicao.svg"
+          alt="Ilustração de um gato e um cão lado a lado, sorrindo"
+          width="640"
+          height="640"
+          fetchpriority="high"
+          class="relative w-full"
+        />
+        <div class="absolute bottom-4 right-0 max-w-[15rem] rounded-2xl bg-superficie p-4 text-sm shadow-sm sm:-right-6">
+          <p class="font-display text-lg leading-tight">Banho e tosa com hora marcada</p>
+          <p class="mt-1 text-texto-suave">Segunda a sábado, com atendimento individual.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

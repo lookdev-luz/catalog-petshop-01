@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Hidratação"><title>Hidratação</title><rect width="480" height="320" fill="#F2D2BC"/><path fill="#E6B99C" d="M40 260h400v20H40z"/>
+<g transform="translate(240 170) scale(0.75)">
+  <ellipse fill="#7A4A2E" cx="-84" cy="-6" rx="34" ry="70" transform="rotate(12 -84 -6)"/>
+  <ellipse fill="#7A4A2E" cx="84" cy="-6" rx="34" ry="70" transform="rotate(-12 84 -6)"/>
+  <ellipse fill="#B77A4E" cx="0" cy="0" rx="82" ry="84"/>
+  <ellipse fill="#F6EADB" cx="0" cy="34" rx="46" ry="36"/>
+  <ellipse fill="#1F1D1B" cx="-30" cy="-16" rx="9" ry="11"/>
+  <ellipse fill="#1F1D1B" cx="30" cy="-16" rx="9" ry="11"/>
+  <circle fill="#fff" cx="-27" cy="-20" r="3"/>
+  <circle fill="#fff" cx="33" cy="-20" r="3"/>
+  <ellipse fill="#1F1D1B" cx="0" cy="18" rx="12" ry="9"/>
+  <path fill="#D9775B" d="M-9 44 Q0 42 9 44 Q9 62 0 66 Q-9 62 -9 44 Z"/>
+</g></svg>

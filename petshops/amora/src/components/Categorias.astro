@@ -1,0 +1,31 @@
+---
+import { categorias } from '../data/produtos';
+---
+<section aria-labelledby="titulo-categorias" class="mx-auto max-w-7xl px-6 py-16 lg:py-20">
+  <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+    <div>
+      <p class="rotulo">Categorias</p>
+      <h2 id="titulo-categorias" class="mt-3 text-4xl sm:text-5xl">Tudo o que o seu pet precisa</h2>
+    </div>
+    <p class="max-w-sm text-texto-suave">Navegue por categoria na vitrine ou busque pelo nome do produto.</p>
+  </div>
+
+  <ul class="mt-10 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
+    {categorias.map((cat, i) => (
+      <li class={i % 2 === 1 ? 'lg:mt-6' : ''}>
+        <a
+          href={`#produtos`}
+          class="group flex h-full flex-col gap-4 rounded-3xl border border-borda bg-superficie p-4 transition-colors hover:border-primaria focus-visible:border-primaria"
+        >
+          <span class="block aspect-square overflow-hidden rounded-2xl bg-fundo-alt">
+            <img src={cat.imagem} alt="" width="300" height="300" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          </span>
+          <span>
+            <span class="block font-display text-xl leading-tight">{cat.nome}</span>
+            <span class="mt-1 block text-sm text-texto-suave">{cat.descricao}</span>
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>

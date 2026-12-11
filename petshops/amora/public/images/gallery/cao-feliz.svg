@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Cão feliz"><title>Cão feliz</title><rect width="600" height="600" fill="#F4EADB"/><path fill="#E9CFB0" d="M60 110c40-60 130-70 180-30s60 120 10 170-150 50-190 0S20 170 60 110z"/>
+<g transform="translate(300 300) scale(1.1)">
+  <ellipse fill="#7A4A2E" cx="-84" cy="-6" rx="34" ry="70" transform="rotate(12 -84 -6)"/>
+  <ellipse fill="#7A4A2E" cx="84" cy="-6" rx="34" ry="70" transform="rotate(-12 84 -6)"/>
+  <ellipse fill="#B77A4E" cx="0" cy="0" rx="82" ry="84"/>
+  <ellipse fill="#F6EADB" cx="0" cy="34" rx="46" ry="36"/>
+  <ellipse fill="#1F1D1B" cx="-30" cy="-16" rx="9" ry="11"/>
+  <ellipse fill="#1F1D1B" cx="30" cy="-16" rx="9" ry="11"/>
+  <circle fill="#fff" cx="-27" cy="-20" r="3"/>
+  <circle fill="#fff" cx="33" cy="-20" r="3"/>
+  <ellipse fill="#1F1D1B" cx="0" cy="18" rx="12" ry="9"/>
+  <path fill="#D9775B" d="M-9 44 Q0 42 9 44 Q9 62 0 66 Q-9 62 -9 44 Z"/>
+</g></svg>
